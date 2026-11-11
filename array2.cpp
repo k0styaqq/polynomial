@@ -18,26 +18,29 @@ int main(){
     int user_size;
     cout << "введите количество элементов массива (1 до 100)" << endl;
     cin >> user_size;
-    int nums[SIZE]{0};
-    for (int i = 0;i<user_size;i++) {
+    float nums[SIZE]{0};
+    int i;
+    for ( i = 0;i<user_size;i++) {
         cout << "введите значение массива с индексом " << i << " :";
         cin>> nums[i];
+        
     }
     cout << endl;
-    int nums2[]{ 0 };
+    cout << "введите значение x : ";
+    int sum = 0;
+    int x;
+    cin >> x;
     for (int j = 0;j < user_size;j++) {
-        if(j%2==0){
-            swap(nums[j], nums[j+1]);
-        }
-        cout << nums[j] << endl;
+        sum += nums[j] * pow(x, j);
     }
+    cout <<"значение палинома :"<< sum;
+
+
+
+
+
+
     
-
-
-    
-
-
-
 
     
     
